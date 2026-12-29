@@ -10,7 +10,7 @@ Data quality, price, rating, category, series vs other books, hypothesis tests a
 - No significant relationship between rating and price (p = 0.356)
 - 219 books have placeholder categories
 
-![Charts](eda_output/eda_charts.png)
+![Charts](eda_charts.png)
 
 ## Run
     pip install -r requirements.txt
