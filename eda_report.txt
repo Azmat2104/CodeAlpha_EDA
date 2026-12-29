@@ -1,0 +1,107 @@
+
+============================================================
+1. DATA QUALITY CHECK
+============================================================
+Rows: 1000 | Columns: 8
+Missing values: 0
+Duplicate rows: 0
+Repeated titles: 1
+Placeholder category books: 219
+
+============================================================
+2. PRICE ANALYSIS
+============================================================
+count    1000.00
+mean       35.07
+std        14.45
+min        10.00
+25%        22.11
+50%        35.98
+75%        47.46
+max        59.99
+Outliers (IQR): 0
+Skewness: -0.038
+
+Books in each price band:
+price_band
+Budget      196
+Standard    288
+Premium     318
+Luxury      198
+
+============================================================
+3. RATING ANALYSIS
+============================================================
+rating
+1    226
+2    196
+3    203
+4    179
+5    196
+Average rating: 2.92
+5-star books (%): 19.6
+
+============================================================
+4. CATEGORY ANALYSIS (PLACEHOLDERS HATA KAR)
+============================================================
+Sabse badi 10 categories:
+                    books  avg_price  avg_rating
+category                                        
+Nonfiction            110      34.26        2.88
+Sequential Art         75      34.57        2.97
+Fiction                65      36.07        3.18
+Young Adult            54      35.45        3.30
+Fantasy                48      39.59        3.08
+Romance                35      33.93        2.63
+Mystery                32      31.72        2.94
+Food and Drink         30      31.41        2.90
+Childrens              29      32.64        2.62
+Historical Fiction     26      33.64        3.23
+
+Sabse mehengi 5 (kam se kam 10 books):
+                books  avg_price  avg_rating
+category                                    
+Travel             11      39.79        2.73
+Fantasy            48      39.59        3.08
+History            18      37.29        2.94
+Womens Fiction     17      36.79        3.12
+Classics           19      36.55        2.47
+
+Sabse achhi rating wali 5 (kam se kam 10 books):
+                    books  avg_price  avg_rating
+category                                        
+Poetry                 19      35.97        3.53
+Humor                  10      33.50        3.40
+Young Adult            54      35.45        3.30
+Historical Fiction     26      33.64        3.23
+Fiction                65      36.07        3.18
+
+============================================================
+5. SERIES VS OTHER BOOKS
+============================================================
+            price_gbp  rating  title_length
+is_series                                  
+Other           35.03    2.93         37.85
+Series (#)      35.15    2.91         41.82
+
+============================================================
+6. HYPOTHESIS TESTS (SIGNIFICANCE LEVEL 0.05)
+============================================================
+Rating vs price (Spearman): p-value = 0.356 -> Not significant
+Title length vs price (Spearman): p-value = 0.512 -> Not significant
+Price across 5 ratings (Kruskal-Wallis): p-value = 0.815 -> Not significant
+
+============================================================
+7. BEST VALUE BOOKS (5 STAR, SABSE SASTI)
+============================================================
+                                                                                  title       category  price_gbp
+                                                             An Abundance of Katherines    Young Adult      10.00
+                                                                   Greek Mythic History        Default      10.23
+                             The Power Greens Cookbook: 140 Delicious Superfood Recipes Food and Drink      11.05
+                                                                     Dear Mr. Knightley        Fiction      11.21
+                                                                    The Darkest Corners    Young Adult      11.33
+Naturally Lean: 125 Nourishing Gluten-Free, Plant-Based Recipes--All Under 300 Calories Food and Drink      11.38
+                                               Fruits Basket, Vol. 2 (Fruits Basket #2) Sequential Art      11.64
+                                                  Old School (Diary of a Wimpy Kid #10)          Humor      11.83
+                          Superman Vol. 1: Before Truth (Superman by Gene Luen Yang #1) Sequential Art      11.89
+                                       Every Heart a Doorway (Every Heart A Doorway #1)        Fantasy      12.16
